@@ -74,7 +74,7 @@ curl -XPOST http://localhost:8000/api/v1/register
 
 ## Endpoint
 
-### POST api/v1/users
+### GET api/v1/users
 
 #### Examples
 ```
@@ -114,7 +114,7 @@ curl -XGET http://localhost:8000/api/v1/users
 
 ## Endpoint
 
-### POST api/v1/user/{id}
+### GET api/v1/user/{id}
 
 #### Examples
 ```
