@@ -42,7 +42,6 @@ curl -XPOST http://curator-api.id.kurioapps.com/auth/login
   }
 }
 ```
-```
 
 # Registration API
 
