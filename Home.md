@@ -2,7 +2,6 @@ Welcome to the Go-Dashboard wiki!
 
 
 # Authentication API
-[Back to API Doc](home)
 
 Everything regarding user authentication.
 
@@ -16,8 +15,8 @@ Everything regarding user authentication.
 #### Parameters
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| email | string | Email of the admin |
-| password | string | Password of the admin |
+| email | string | Email |
+| password | string | Password |
 
 #### Examples
 ```
