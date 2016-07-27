@@ -19,7 +19,7 @@ Everything regarding user authentication.
 
 #### Examples
 ```
-curl -XPOST http://curator-api.id.kurioapps.com/auth/login
+curl -XPOST http://localhost:8000/api/v1/auth/login
 {
     "email" : "nuel@example.com",
     "password" : "secret123",
