@@ -141,4 +141,19 @@ curl -XGET http://localhost:8000/api/v1/user/1
 }
 ```
 
+## Testing Documentation
+To ensure all endpoints and functions on this project run proper expectation, Go-Dashboard use phpunit.
+Use this command to run php unit:
+```
+c:\xampp\htdocs\Go-Dashboard> phpunit
+```
+
+Here are List of test case on curator API:
+
+| Test Case | Class Test | Description |
+| ---- | ---- | ----------- |
+| testDisplaysRegistrationForm| - | Ensure route is right |
+| testNewUserRegistration| User Repository | Ensure form registration is good |
+| testCreate| User Repository | Ensure user is inserted to database |
+
 ```
